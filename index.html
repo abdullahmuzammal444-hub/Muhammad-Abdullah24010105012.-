@@ -1,0 +1,139 @@
+<html>
+<head>
+    <title>Invoice Table</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+        }
+
+      
+
+        table {
+            
+            width: 80%;
+            margin: auto;
+            border-spacing: 0 0px;box-shadowborder-radius
+        }
+
+        th, td {
+            
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #ddd;
+        }
+
+        
+        .progress {
+            background-color: green;
+            color: white;
+            padding: 5px;
+        }
+
+        .open {
+            background-color: orange;
+            color: white;
+            padding: 5px;
+        }
+
+        .hold {
+            background-color: red;
+            color: white;
+            padding: 5px;
+        }
+      
+tr:nth-child(even) {
+    background-color: #f2f2f2; 
+}
+
+    </style>
+</head>
+
+<body>
+
+<h2>Invoice Table</h2>
+
+<table>
+    <tr>
+        <th>INVOICE ID</th>
+        <th>CUSTOMER</th>
+        <th>SHIP</th>
+        <th>PRICE</th>
+        <th>PURCHASED PRICE</th>
+        <th>STATUS</th>
+    </tr>
+
+    <tr>
+        <td>1001</td>
+        <td>ALI</td>
+        <td>AMERICA</td>
+        <td>$2000</td>
+        <td>$1200</td>
+        <td><span class="progress">Progress</span></td>
+    </tr>
+
+    <tr>
+        <td>1002</td>
+        <td>UMER</td>
+        <td>CANADA</td>
+        <td>$3000</td>
+        <td>$1300</td>
+        <td><span class="open">Open</span></td>
+    </tr>
+
+    <tr>
+        <td>1003</td>
+        <td>ABDULLAH</td>
+        <td>AUSTRALIA</td>
+        <td>$4000</td>
+        <td>$1400</td>
+        <td><span class="hold">On hold</span></td>
+    </tr>
+     <tr>
+        <td>1004</td>
+        <td>SUBHAN</td>
+        <td>NETHERLAND</td>
+        <td>$5000</td>
+        <td>$1500</td>
+        <td><span class="progress">progress</span></td>
+    </tr>
+     <tr>
+        <td>1005</td>
+        <td>AHMED</td>
+        <td>UK</td>
+        <td>$6000</td>
+        <td>$1600</td>
+        <td><span class="On hold">On hold</span></td>
+    </tr>
+     <tr>
+        <td>1006</td>
+        <td>BILAL</td>
+        <td>NEWZELAND</td>
+        <td>$7000</td>
+        <td>$1700</td>
+        <td><span class="open">Open</span></td>
+    </tr>
+     <tr>
+        <td>1007</td>
+        <td>ZYAN</td>
+        <td>SOUTH AFRICA</td>
+        <td>$8000</td>
+        <td>$1800</td>
+        <td><span class="open">Open</span></td>
+    </tr>
+     <tr>
+        <td>1008</td>
+        <td>MESSUM</td>
+        <td>UAE</td>
+        <td>$9000</td>
+        <td>$1900</td>
+       <td><span class="progress">progress</span></td>
+    </tr>
+
+</table>
+
+</body>
+</html>
